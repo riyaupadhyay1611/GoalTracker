@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pact-cream text-pact-night font-pixel text-xs leading-relaxed;
+    image-rendering: pixelated;
+  }
+}
+
+@layer components {
+  .pixel-panel {
+    @apply bg-white border-2 border-pact-night rounded-pixel shadow-pixel p-4;
+  }
+
+  .pixel-btn {
+    @apply border-2 border-pact-night rounded-pixel shadow-pixel-sm px-3 py-2 bg-pact-pink
+      hover:bg-pact-pinkDark active:translate-x-[2px] active:translate-y-[2px] active:shadow-none
+      transition-all cursor-pointer text-pact-night;
+  }
+
+  .pixel-btn-primary {
+    @apply pixel-btn bg-pact-purple text-white hover:bg-pact-purpleDark;
+  }
+
+  .pixel-input {
+    @apply border-2 border-pact-night rounded-pixel px-2 py-2 bg-white focus:outline-none
+      focus:ring-2 focus:ring-pact-purple text-xs;
+  }
+
+  .progress-track {
+    @apply w-full h-3 bg-pact-night/10 border-2 border-pact-night rounded-pixel overflow-hidden;
+  }
+
+  .progress-fill {
+    @apply h-full bg-pact-pinkDark transition-all duration-500;
+  }
+}
